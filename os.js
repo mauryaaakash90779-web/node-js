@@ -1,0 +1,10 @@
+const a = require('os');
+// console.log(a.cpus());
+// console.log(a.arch());
+// console.log(a.type());
+console.log(a.availableParallelism());
+console.log(a.release());
+console.log(a.hostname());
+console.log(a.platform());
+console.log(a.uptime());
+console.log(a.machine());
